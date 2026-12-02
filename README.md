@@ -1,5 +1,5 @@
-# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+# Ex. No.6  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+### DATE: 02-12-2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -45,8 +45,8 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name: Vignesh S
+### Register Number: 26015696
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
